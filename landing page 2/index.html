@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Fresh Grocery Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Fresh Grocery Shop</h1>
+        <p>Fresh Fruits, Vegetables & Daily Essentials</p>
+        <button class="btn" onclick="shopNow()">Shop Now</button>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Categories</h2><br>
+        <div class="category-box">🥦 Vegetables</div>
+        <div class="category-box">🍎 Fruits</div>
+        <div class="category-box">🥛 Dairy</div>
+        <div class="category-box">🍞 Bakery</div>
+    </section>
+
+    <!-- Products -->
+    <section class="products">
+        <h2> Products</h2><br>
+        <div class="product-card">
+            <h3>Tomato</h3>
+            <p>₹40 / kg</p>
+            <button onclick="addCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <h3>Milk</h3>
+            <p>₹30</p>
+            <button onclick="addCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <h3>Apple</h3>
+            <p>₹120 / kg</p>
+            <button onclick="addCart()">Add to Cart</button>
+        </div>
+    </section>
+
+    <!-- Offer -->
+    <section class="offer">
+        🎉 Flat 20% OFF on First Order
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        Contact: +91 81084 60821 | Thane
+    </footer>
+
+    <script>
+        function shopNow(){
+            alert("Welcome to Fresh Grocery Shop!");
+        }
+
+        function addCart(){
+            alert("Product added to cart!");
+        }
+    </script>
+
+</body>
+</html>
